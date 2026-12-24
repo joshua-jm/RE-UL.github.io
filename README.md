@@ -1,5 +1,5 @@
 # RE-UL.github.io
-# 를 (REUL)
+# 를 (RE:UL)
 
 ## About Us
 
